@@ -1,0 +1,41 @@
+.navbar {
+  position: sticky; top: 0; z-index: 100;
+  background: rgba(10, 10, 15, 0.85);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border);
+}
+.navbar-inner {
+  max-width: 1100px; margin: 0 auto;
+  padding: 0 24px;
+  height: 56px;
+  display: flex; align-items: center; gap: 32px;
+}
+.navbar-brand {
+  display: flex; align-items: center; gap: 8px;
+  font-family: var(--font-display); font-size: 17px; font-weight: 800;
+  color: var(--text-primary); text-decoration: none; letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+.brand-icon { color: var(--accent); font-size: 20px; }
+.navbar-links {
+  display: flex; gap: 4px; flex: 1;
+}
+.nav-link {
+  padding: 6px 14px; border-radius: 6px;
+  font-size: 13px; font-weight: 500;
+  color: var(--text-secondary); text-decoration: none;
+  transition: all 0.15s ease;
+}
+.nav-link:hover { color: var(--text-primary); background: var(--bg-hover); }
+.nav-link.active { color: var(--accent); background: var(--accent-dim); }
+.navbar-right { display: flex; align-items: center; gap: 12px; }
+.session-badge {
+  display: flex; align-items: center; gap: 8px;
+  padding: 5px 12px; border-radius: 100px;
+  background: var(--bg-card); border: 1px solid var(--border);
+}
+.session-name { font-size: 12px; color: var(--text-secondary); }
+.session-score {
+  font-family: var(--font-mono); font-size: 12px;
+  color: var(--accent); font-weight: 700;
+}

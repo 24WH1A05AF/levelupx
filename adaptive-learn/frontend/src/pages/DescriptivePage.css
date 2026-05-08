@@ -1,0 +1,113 @@
+.desc-header {
+  display: flex; align-items: flex-start; justify-content: space-between;
+  margin-bottom: 24px; flex-wrap: wrap; gap: 12px;
+}
+
+.desc-card { max-width: 760px; margin-bottom: 24px; }
+
+.q-text {
+  font-size: 18px; font-weight: 500; line-height: 1.7;
+  margin-bottom: 8px; color: var(--text-primary);
+}
+.q-hint { font-size: 12px; color: var(--text-muted); margin-bottom: 16px; }
+
+.rubric-box {
+  padding: 14px; background: var(--bg); border: 1px solid var(--border);
+  border-radius: var(--radius-sm); margin-bottom: 20px;
+}
+.rubric-label {
+  font-size: 11px; font-weight: 700; text-transform: uppercase;
+  letter-spacing: 0.05em; color: var(--text-muted); margin-bottom: 10px;
+}
+.rubric-list { display: flex; flex-wrap: wrap; gap: 6px; }
+.rubric-item {
+  font-size: 12px; color: var(--text-secondary);
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: 6px; padding: 4px 10px;
+}
+
+.textarea-wrap { position: relative; margin-bottom: 20px; }
+.desc-textarea {
+  width: 100%; padding: 16px;
+  background: var(--bg); border: 1px solid var(--border-light);
+  border-radius: var(--radius-sm); color: var(--text-primary);
+  font-family: var(--font-body); font-size: 15px; line-height: 1.7;
+  resize: vertical; outline: none; transition: border-color 0.2s;
+  min-height: 250px;
+}
+.desc-textarea:focus { border-color: var(--accent); }
+.desc-textarea:disabled { opacity: 0.7; cursor: not-allowed; }
+.textarea-footer {
+  display: flex; justify-content: flex-end; padding: 8px 4px 0;
+}
+.word-count { font-family: var(--font-mono); font-size: 11px; }
+.word-count.low { color: var(--red); }
+.word-count.ok { color: var(--amber); }
+.word-count.good { color: var(--green); }
+
+.desc-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+
+/* Evaluation panel */
+.eval-panel { max-width: 760px; }
+.eval-header { margin-bottom: 16px; }
+.eval-score-wrap { display: flex; align-items: baseline; gap: 8px; }
+.eval-big-score {
+  font-family: var(--font-display); font-size: 56px; font-weight: 800;
+  letter-spacing: -0.04em; line-height: 1;
+}
+.eval-out { font-size: 20px; color: var(--text-muted); }
+.eval-grade {
+  padding: 4px 14px; border-radius: 100px; font-size: 13px; font-weight: 600;
+}
+.grade-excellent { background: var(--green-dim); color: var(--green); }
+.grade-good { background: rgba(99,181,255,0.12); color: #63b5ff; }
+.grade-satisfactory { background: var(--amber-dim); color: var(--amber); }
+.grade-needs-improvement { background: rgba(255,140,60,0.12); color: #ff8c3c; }
+.grade-poor { background: var(--red-dim); color: var(--red); }
+
+.eval-summary {
+  font-size: 14px; line-height: 1.7; color: var(--text-secondary);
+  margin-bottom: 24px;
+}
+
+.rubric-scores { display: flex; flex-direction: column; gap: 10px; margin-bottom: 24px; }
+.rubric-score-item { display: flex; align-items: center; gap: 12px; }
+.rs-label {
+  width: 100px; font-size: 12px; font-weight: 600;
+  text-transform: capitalize; color: var(--text-secondary); flex-shrink: 0;
+}
+.rs-bar-wrap {
+  flex: 1; height: 6px; background: var(--bg);
+  border-radius: 100px; overflow: hidden;
+}
+.rs-bar { height: 100%; border-radius: 100px; transition: width 0.6s ease; }
+.rs-val { font-family: var(--font-mono); font-size: 11px; color: var(--text-secondary); width: 32px; text-align: right; }
+
+.eval-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 20px; }
+.eval-col { }
+.eval-col-title {
+  font-size: 11px; font-weight: 700; text-transform: uppercase;
+  letter-spacing: 0.05em; margin-bottom: 8px;
+}
+.green-title { color: var(--green); }
+.amber-title { color: var(--amber); }
+.eval-col-item {
+  font-size: 12px; padding: 8px 12px; border-radius: 6px;
+  margin-bottom: 6px; line-height: 1.5;
+}
+.green-item { background: var(--green-dim); }
+.amber-item { background: var(--amber-dim); }
+
+.sample-answer {
+  padding: 16px; background: var(--accent-dim);
+  border: 1px solid rgba(108,99,255,0.2); border-radius: var(--radius-sm);
+}
+.sample-label {
+  font-size: 11px; font-weight: 700; text-transform: uppercase;
+  color: var(--accent); margin-bottom: 10px; letter-spacing: 0.05em;
+}
+.sample-answer p { font-size: 13px; line-height: 1.7; color: var(--text-secondary); }
+
+@media (max-width: 600px) {
+  .eval-cols { grid-template-columns: 1fr; }
+}
